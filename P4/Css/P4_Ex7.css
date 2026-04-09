@@ -1,0 +1,109 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-image: url('https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=1920&q=80');
+    background-attachment: fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+}
+
+#titol,
+#informacio_SS,
+#planetes,
+#taules,
+#informacio_P,
+#peu {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #000;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.fila-superior {
+    display: flex;
+    gap: 20px;
+}
+
+#informacio_SS {
+    flex: 2;
+}
+
+#planetes {
+    flex: 1;
+}
+
+table {
+    border-collapse: collapse;
+    width: 60%;
+    margin: 20px 0;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+
+.taula-fisica th {
+    background-color: #FFB300;
+    width: 30%;
+}
+
+.taula-fisica td {
+    background-color: #FFF59D;
+}
+
+.taula-atmosferica th,
+.taula-atmosferica td {
+    background-color: #FFAB91;
+}
+
+
+.taula-atmosferica .fila-blanca th,
+.taula-atmosferica .fila-blanca td {
+    background-color: #FFFFFF;
+}
+
+h1 {
+    color: blue;
+    font-family: monospace;
+    text-align: center;
+}
+
+h5 {
+    color: orange;
+    font-family: monospace;
+    text-align: right;
+}
+
+strong {
+    color: blue;
+    text-decoration: overline;
+}
+
+.foto-principal {
+    width: 40%;
+    display: block;
+    margin: 0 auto;
+}
+
+ul {
+    list-style-type: square;
+}
+
+ol {
+    list-style-type: decimal-leading-zero;
+}
+
+.banc-fotografies {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.banc-fotografies img {
+    width: 150px;
+    border: 1px solid #000;
+}

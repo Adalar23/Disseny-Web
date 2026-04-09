@@ -1,0 +1,46 @@
+body {
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+
+table {
+    border: 4px double #000;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #000;
+    color: #380B61;
+    padding: 20px;
+}
+
+
+th {
+    font-weight: bold;
+    text-align: center;
+}
+
+td {
+    text-align: right;
+}
+
+
+.celda-negra {
+    background-color: #001f4d;
+    color: white;
+}
+
+
+.cabecera-azul {
+    background-color: #00ace6;
+}
+
+.columna-azul {
+    background-color: #4d88d6;
+}
+
+.fila-especial {
+    background-color: #99cedb;
+}
